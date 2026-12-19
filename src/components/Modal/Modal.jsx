@@ -1,10 +1,10 @@
 import './Modal.css';
 
-function Modal() {
+function Modal({ image, onClose }) {
   return (
-    <div className="overlay">
+    <div className="overlay" onClick={onClose}>
       <div className="modal">
-        <img src="" alt="" />
+        <img src={image} alt="" />
       </div>
     </div>
   );
