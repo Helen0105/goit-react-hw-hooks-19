@@ -2,3 +2,5 @@
 //query
 //page
 //isloading
+//error
+//selectedImage

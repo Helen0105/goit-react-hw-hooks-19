@@ -1,9 +1,19 @@
-function ImageGalleryItem() {
+import ImageGalleryItem from "../ImageGalleryItem/ImageGalleryItem";
+import "./ImageGalleryItem.css";
+
+function ImageGallery({ images }) {
   return (
-    <li className="gallery-item">
-      <img src="" alt="" />
-    </li>
+    <ul className="gallery">
+      {images.map((image) => {
+        return (
+          <ImageGalleryItem
+            key={image.id}
+            image={image}
+          />
+        );
+      })}
+    </ul>
   );
 }
 
-export default ImageGalleryItem;
+export default ImageGallery;

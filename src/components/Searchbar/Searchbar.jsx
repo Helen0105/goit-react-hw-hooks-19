@@ -1,3 +1,6 @@
+import './Searchbar.css';
+
+
 function SearchBar() {
   return (
     <header className="searchbar">

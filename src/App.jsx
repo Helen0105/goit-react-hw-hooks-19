@@ -1,16 +1,17 @@
-import SearchBar from './components/Searchbar/Searchbar'
-
-import './App.css'
+import { useState } from 'react';
+import SearchBar from './components/Searchbar/Searchbar';
+import ImageGallery from './components/ImageGallery/ImageGallery';
+import './App.css';
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [images, setImages] = useState([]);
 
   return (
     <>
-    <SearchBar/>
-    <Im/>
+      <SearchBar />
+      <ImageGallery images={images} />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
