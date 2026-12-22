@@ -53,12 +53,12 @@ function App() {
 
   // const [images, setImages] = useState([]);
 
-const {images} = useContext(ImageContext)
+
 
   return (
     <>
       <SearchBar />
-      <ImageGallery images={images} />
+      <ImageGallery/>
 
       {/* <Button/>
       <Loader/>
